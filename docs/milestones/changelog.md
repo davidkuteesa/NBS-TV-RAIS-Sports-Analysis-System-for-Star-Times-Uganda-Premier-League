@@ -1,1 +1,2 @@
 - [2017-03-08] Initial RAIS concept and sports broadcast requirements.
+- [2017-06-14] Built core match summary and head-to-head statistics module.
