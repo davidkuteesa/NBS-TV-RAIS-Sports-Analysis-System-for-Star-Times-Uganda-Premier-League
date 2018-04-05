@@ -3,3 +3,4 @@
 - [2017-08-22] Added interactive formation builder for coaches and pundits.
 - [2017-10-11] Integrated video playback area alongside live stats panels.
 - [2018-02-14] Deployed StarTimes Uganda Premier League (SUPL) workflow at NBS TV.
+- [2018-04-05] Added backend upload interface for producers and sponsored material.
