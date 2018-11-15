@@ -5,3 +5,4 @@
 - [2018-02-14] Deployed StarTimes Uganda Premier League (SUPL) workflow at NBS TV.
 - [2018-04-05] Added backend upload interface for producers and sponsored material.
 - [2018-06-21] Studio onboarding with Mujib Kasule (NBS TV) and broadcast team.
+- [2018-11-15] Extended studio compatibility and onboarding for NTV Uganda (David Lumansi).
