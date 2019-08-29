@@ -8,3 +8,4 @@
 - [2018-11-15] Extended studio compatibility and onboarding for NTV Uganda (David Lumansi).
 - [2019-02-07] Expanded league schemas to support English Premier League (EPL).
 - [2019-05-16] Performance tuning for live fixtures and Highcharts overlays.
+- [2019-08-29] Added demo walkthrough video link and consolidated documentation.
