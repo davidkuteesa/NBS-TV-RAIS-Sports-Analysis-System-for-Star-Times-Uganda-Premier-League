@@ -7,7 +7,7 @@
 
 ### Demo Walkthrough
 Watch the live studio walkthrough video:
-* **[RAIS Sports Analysis System — Demo Walkthrough (YouTube)](https://www.youtube.com/watch?v=Y3AFLaZp4T4)**
+[![RAIS Sports Analysis System — Demo Walkthrough](https://img.youtube.com/vi/Y3AFLaZp4T4/hqdefault.jpg)](https://www.youtube.com/watch?v=Y3AFLaZp4T4)
 
 ## Notable Users & Broadcasters
 * **Mujib Kasule** *(Proline FC Director)* — Used RAIS for live tactical and match analysis at **NBS TV**
