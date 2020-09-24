@@ -10,3 +10,4 @@
 - [2019-05-16] Performance tuning for live fixtures and Highcharts overlays.
 - [2019-08-29] Added demo walkthrough video link and consolidated documentation.
 - [2020-03-18] Refined multi-league fixtures syncing and caching for extended EPL & SUPL seasons.
+- [2020-09-24] Improved sponsored-media upload workflow and asset validation in producer backend.
