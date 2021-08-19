@@ -12,6 +12,10 @@ Recorded and presented personally by me — walking through the live **RAIS** in
 
 > *Click the thumbnail above to watch the full walkthrough on YouTube (recorded and presented by me).*
 
+### Presenting to StarTimes & NBS TV Teams
+![Presenting RAIS to StarTimes and NBS TV Teams](screenshots/nbs_supl_4.png)
+*Live system presentation and onboarding session demonstrating RAIS workflows to the **StarTimes Uganda** and **NBS TV** broadcast teams.*
+
 ## Notable Users & Broadcasters
 * **Mujib Kasule** *(Proline FC Director)* — Used RAIS for live tactical and match analysis at **NBS TV**
 * **David Lumansi** — Used RAIS for live sports broadcast analysis at **NTV Uganda**
@@ -32,9 +36,11 @@ Recorded and presented personally by me — walking through the live **RAIS** in
 * **Producer & Coach Backend:** Role-based upload interface to manage match media, talking points, and **sponsored material** for broadcast compliance.
 
 ## Tech Stack
-* **Backend:** PHP, MySQL (PDO)
-* **Frontend:** JavaScript (AJAX), HTML5, CSS3, Highcharts
-* **Data Layer:** JSON APIs, structured league feeds, media asset management
+* **Backend & APIs (PHP & MySQL / PDO):** Powers the core server-side logic, relational storage for leagues/fixtures/H2H stats, producer upload portals, and role-based access control.
+* **Data Automation & Feeds (Python):** Used for automated fixture ingestion scripts, external league data parsing (SUPL & EPL), and pre-match statistical aggregation jobs.
+* **Frontend & Studio Display (JavaScript, AJAX, HTML5, CSS3, Highcharts):** Delivers responsive, high-contrast studio dashboards, interactive formation boards, real-time score updates without page reloads, and broadcast-ready charts.
+* **Cloud & Media Hosting (AWS):** Reliable cloud infrastructure and object storage patterns for hosting media assets, video clips, sponsored graphics, and automated database backups during peak matchdays.
+* **Data Layer:** Structured JSON APIs, caching, and media asset management.
 
 ## Documentation
 * [System Architecture](docs/architecture.md)
