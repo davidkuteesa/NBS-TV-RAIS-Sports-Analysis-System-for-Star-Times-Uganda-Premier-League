@@ -12,3 +12,4 @@
 - [2020-03-18] Refined multi-league fixtures syncing and caching for extended EPL & SUPL seasons.
 - [2020-09-24] Improved sponsored-media upload workflow and asset validation in producer backend.
 - [2021-02-11] Performance optimizations for video area playback alongside live H2H overlays.
+- [2021-08-19] Updated README and changelog to reflect 2017-2021 evolution and recorded walkthrough.

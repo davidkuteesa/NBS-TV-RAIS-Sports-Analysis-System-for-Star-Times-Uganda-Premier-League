@@ -3,11 +3,14 @@
 > **Note:** The full source code is private and not publicly hosted here. However, I'm happy to walk through the codebase privately on demand for technical interviews or educational purposes.
 
 ## Overview
-**RAIS** enables presenters and sports trainers to bring sports to life, with tailored features highlighting key aspects of competitions including games, teams, and players. Built between **2017 and 2019**, the system evolved across multiple broadcast cycles—starting with the **StarTimes Uganda Premier League (SUPL)** and later expanding to cover the **English Premier League (EPL)**—deployed across both **NBS TV** and **NTV Uganda** studio workflows.
+**RAIS** enables presenters and sports trainers to bring sports to life, with tailored features highlighting key aspects of competitions including games, teams, and players. Built between **2017 and 2021**, the system evolved across multiple broadcast cycles—starting with the **StarTimes Uganda Premier League (SUPL)** and later expanding to cover the **English Premier League (EPL)**—deployed across both **NBS TV** and **NTV Uganda** studio workflows.
 
 ### Demo Walkthrough
-Watch the live studio walkthrough video:
-[![RAIS Sports Analysis System — Demo Walkthrough](https://img.youtube.com/vi/Y3AFLaZp4T4/hqdefault.jpg)](https://www.youtube.com/watch?v=Y3AFLaZp4T4)
+Recorded and presented personally by me — walking through the live **RAIS** interface, tactical formations, match summaries, and producer workflows:
+
+[![RAIS Sports Analysis System — Demo Walkthrough (Recorded & Presented by Me)](https://img.youtube.com/vi/Y3AFLaZp4T4/hqdefault.jpg)](https://www.youtube.com/watch?v=Y3AFLaZp4T4)
+
+> *Click the thumbnail above to watch the full walkthrough on YouTube (recorded and presented by me).*
 
 ## Notable Users & Broadcasters
 * **Mujib Kasule** *(Proline FC Director)* — Used RAIS for live tactical and match analysis at **NBS TV**
@@ -36,4 +39,4 @@ Watch the live studio walkthrough video:
 ## Documentation
 * [System Architecture](docs/architecture.md)
 * [Database Schema (Sanitized)](docs/database-schema.md)
-* [Evolution Timeline (2017–2019)](docs/milestones/changelog.md)
+* [Evolution Timeline (2017–2021)](docs/milestones/changelog.md)
